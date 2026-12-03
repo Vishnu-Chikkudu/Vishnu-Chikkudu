@@ -1,6 +1,9 @@
 ### Hi there, I'm Vishnu Chikkudu 👋
 
-I'm a **Software Engineer** from Hyderabad, India, focused on building responsive web applications and Python-based solutions. I enjoy writing clean, maintainable code, working with RESTful APIs, and continuously exploring full-stack development and AI/ML.
+Motivated Software Engineer with a strong foundation in software development, web technologies, and problem solving. Ex
+perienced in developing responsive web applications using modern JavaScript frameworks and Python-based solutions.
+Passionate about writing clean, maintainable code, building scalable applications, and continuously learning emerging tech
+nologies. Strong understanding of RESTful APIs, version control, and collaborative software development practices.
 
 #### 🛠️ Tech Stack
 - **Languages:** Python, JavaScript, SQL
