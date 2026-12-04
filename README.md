@@ -19,4 +19,4 @@ nologies. Strong understanding of RESTful APIs, version control, and collaborati
 #### 📫 Connect with Me
 - **Email:** chikkuduv3@gmail.com
 - **LinkedIn:** [Vishnu Chikkudu](https://www.linkedin.com/in/vishnu-chikkudu-3762b32a5/)
-- **Portfolio:** [Your Portfolio](https://your-portfolio-link.com)
+- **Portfolio:** [Your Portfolio](https://vishnu-chikkudu-portfolio.netlify.app/)
