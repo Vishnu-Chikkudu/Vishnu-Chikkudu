@@ -11,9 +11,9 @@
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=chikkuduv3@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="28" alt="Email" /></a>
 </p>
 
----
+<br />
 
-## About Me
+<img src="./assets/section-about.svg" alt="01 · About Me" width="100%" />
 
 I am **Vishnu Chikkudu**, a **Python Developer** based in **Hyderabad, Telangana, India**, with **500+ hours of hands-on coding experience** building responsive, API-driven web applications using **Python**, **JavaScript**, and **React**.
 
@@ -21,18 +21,18 @@ I am **Vishnu Chikkudu**, a **Python Developer** based in **Hyderabad, Telangana
 - **Current Track:** Strengthening end-to-end engineering skills in the **NxtWave Intensive Python Full Stack** program.
 - **Engineering Habits:** Clean component architecture, graceful loading and error handling, responsive design across viewports, and collaborative workflows via **Git** and **GitHub**.
 
----
+<br />
 
-## Education
+<img src="./assets/section-education.svg" alt="02 · Education" width="100%" />
 
 | Timeline | Program | Institution |
 | :--- | :--- | :--- |
 | **2026 – 2027** | **Python Full Stack Training** | **NxtWave Intensive**, Hyderabad |
 | **2022 – 2026** | **Bachelor of Technology (B.Tech)** | **SVS Group of Institutions**, Hanamkonda |
 
----
+<br />
 
-## Selected Projects
+<img src="./assets/section-projects.svg" alt="03 · Selected Projects" width="100%" />
 
 <table>
   <tr>
@@ -65,17 +65,17 @@ I am **Vishnu Chikkudu**, a **Python Developer** based in **Hyderabad, Telangana
   </tr>
 </table>
 
----
+<br />
 
-## Technical Skills
+<img src="./assets/section-skills.svg" alt="04 · Technical Skills" width="100%" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,js,react,html,css,tailwind,mysql,sqlite,git,github,vscode,netlify&perline=12&theme=dark" alt="Python, JavaScript, React, HTML5, CSS3, Tailwind CSS, MySQL, SQLite, Git, GitHub, VS Code, Netlify" />
 </p>
 
----
+<br />
 
-## GitHub Activity &amp; Contribution Heatmap
+<img src="./assets/section-activity.svg" alt="05 · GitHub Activity" width="100%" />
 
 <div align="center">
   <a href="https://github.com/Vishnu-Chikkudu">
@@ -89,17 +89,20 @@ I am **Vishnu Chikkudu**, a **Python Developer** based in **Hyderabad, Telangana
 
 <div align="center">
   <a href="https://github.com/Vishnu-Chikkudu">
-    <img src="https://streak-stats.demolab.com/?user=Vishnu-Chikkudu&background=190B12&border=451126&ring=C77B9B&fire=E5B5C7&currStreakLabel=F8F0F3&sideLabels=E5B5C7&currStreakNum=F8F0F3&sideNums=F8F0F3&dates=C77B9B" alt="Vishnu Chikkudu's GitHub Streak Stats" />
+    <img src="https://streak-stats.demolab.com/?user=Vishnu-Chikkudu&background=190B12&border=701A3D&ring=C77B9B&fire=F59E0B&currStreakLabel=F8F0F3&sideLabels=E5B5C7&currStreakNum=F8F0F3&sideNums=38BDF8&dates=C77B9B" alt="Vishnu Chikkudu's GitHub Streak Stats" />
   </a>
 </div>
 
----
+<br />
 
-## Connect
+<img src="./assets/section-connect.svg" alt="06 · Connect" width="100%" />
 
-[Portfolio](https://vishnu-chikkudu-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/vishnu-chikkudu-3762b32a5/) · [GitHub](https://github.com/Vishnu-Chikkudu) · [chikkuduv3@gmail.com](mailto:chikkuduv3@gmail.com)
-
----
+<p align="center">
+  <a href="https://vishnu-chikkudu-portfolio.netlify.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/vishnu-chikkudu-3762b32a5/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Vishnu-Chikkudu"><strong>GitHub</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:chikkuduv3@gmail.com"><strong>chikkuduv3@gmail.com</strong></a>
+</p>
 
 <div align="center">
   <img src="./assets/vishnu-footer.svg" alt="Vishnu Chikkudu — Python & Full-Stack Developer" width="100%" />

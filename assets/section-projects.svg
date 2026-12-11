@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="100%" height="100%" role="img" aria-labelledby="vc-proj-title">
+  <title id="vc-proj-title">03 · SELECTED PROJECTS</title>
+  <defs>
+    <linearGradient id="vc-proj-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10070C" />
+      <stop offset="55%" stop-color="#190B12" />
+      <stop offset="100%" stop-color="#2D0C1A" />
+    </linearGradient>
+    <linearGradient id="vc-proj-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15" />
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="75%" stop-color="#2DD4BF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#C77B9B" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="vc-proj-pill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.14" />
+    </linearGradient>
+    <filter id="vc-proj-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="vc-proj-clip">
+      <rect x="0" y="0" width="1200" height="64" rx="12" />
+    </clipPath>
+  </defs>
+  <style>
+    .vc-proj-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .vc-proj-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#vc-proj-clip)">
+    <rect width="1200" height="64" fill="url(#vc-proj-bg)" />
+    <line x1="0" y1="62.5" x2="1200" y2="62.5" stroke="#451126" stroke-width="1.5" />
+    <line x1="0" y1="62.5" x2="1200" y2="62.5" stroke="url(#vc-proj-sweep)" stroke-width="2" stroke-dasharray="280 920" filter="url(#vc-proj-glow)">
+      <animate attributeName="stroke-dashoffset" from="1200" to="0" dur="5.5s" repeatCount="indefinite" />
+    </line>
+    <g opacity="1">
+      <animate attributeName="opacity" from="0.35" to="1" dur="0.7s" fill="freeze" />
+      <animateTransform attributeName="transform" type="translate" from="-12 0" to="0 0" dur="0.7s" fill="freeze" />
+      <rect x="18" y="16" width="44" height="30" rx="8" fill="url(#vc-proj-pill)" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1" />
+      <text x="40" y="36" text-anchor="middle" class="vc-proj-mono" font-size="13" font-weight="700" fill="#2DD4BF">03</text>
+      <circle cx="80" cy="31" r="3.5" fill="#38BDF8" filter="url(#vc-proj-glow)">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.8s" repeatCount="indefinite" />
+      </circle>
+      <text x="96" y="37" class="vc-proj-sans" font-size="18" font-weight="700" letter-spacing="1.6" fill="#F8F0F3">SELECTED PROJECTS</text>
+      <text x="1176" y="36" text-anchor="end" class="vc-proj-mono" font-size="12" letter-spacing="0.6" fill="#C77B9B">Deployed Apps &amp; Source Repositories</text>
+    </g>
+    <rect x="0.75" y="0.75" width="1198.5" height="62.5" rx="11.5" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1" />
+  </g>
+</svg>
