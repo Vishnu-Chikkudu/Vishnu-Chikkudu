@@ -1,22 +1,106 @@
-### Hi there, I'm Vishnu Chikkudu 👋
+<div align="center">
+  <a href="https://vishnu-chikkudu-portfolio.netlify.app/">
+    <img src="./assets/vishnu-hero.svg" alt="Vishnu Chikkudu — Python Developer | Full-Stack Web Developer | API & UI Builder" width="100%" />
+  </a>
+</div>
 
-Motivated Software Engineer with a strong foundation in software development, web technologies, and problem solving. Ex
-perienced in developing responsive web applications using modern JavaScript frameworks and Python-based solutions.
-Passionate about writing clean, maintainable code, building scalable applications, and continuously learning emerging tech
-nologies. Strong understanding of RESTful APIs, version control, and collaborative software development practices.
+<p align="center">
+  <a href="https://vishnu-chikkudu-portfolio.netlify.app/" title="Portfolio"><img src="https://skillicons.dev/icons?i=netlify&theme=dark" height="28" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/vishnu-chikkudu-3762b32a5/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="28" alt="LinkedIn" /></a>
+  <a href="https://github.com/Vishnu-Chikkudu" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="28" alt="GitHub" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=chikkuduv3@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="28" alt="Email" /></a>
+</p>
 
-#### 🛠️ Tech Stack
-- **Languages:** Python, JavaScript, SQL
-- **Frontend:** React, HTML5, CSS3, Tailwind CSS
-- **Backend & APIs:** RESTful API Integration
-- **Databases:** MySQL, SQLite
-- **Tools & Deployment:** Git, GitHub, VS Code, Netlify
+---
 
-#### 🚀 Featured Projects
-- **[Movie Finder](https://github.com/your-username/movie-finder)** — A responsive movie search application built with reusable components and TMDB API integration for real-time search, ratings, and details, deployed on Netlify.
-- **[Personal Portfolio](https://github.com/your-username/portfolio)** — A responsive portfolio website showcasing my web development projects and technical skills.
+## About Me
 
-#### 📫 Connect with Me
-- **Email:** chikkuduv3@gmail.com
-- **LinkedIn:** [Vishnu Chikkudu](https://www.linkedin.com/in/vishnu-chikkudu-3762b32a5/)
-- **Portfolio:** [Your Portfolio](https://vishnu-chikkudu-portfolio.netlify.app/)
+I am **Vishnu Chikkudu**, a **Python Developer** based in **Hyderabad, Telangana, India**, with **500+ hours of hands-on coding experience** building responsive, API-driven web applications using **Python**, **JavaScript**, and **React**.
+
+- **Core Focus:** Consuming and integrating **RESTful APIs**, structuring relational data with **MySQL** and **SQLite**, and crafting clean, maintainable frontend interfaces.
+- **Current Track:** Strengthening end-to-end engineering skills in the **NxtWave Intensive Python Full Stack** program.
+- **Engineering Habits:** Clean component architecture, graceful loading and error handling, responsive design across viewports, and collaborative workflows via **Git** and **GitHub**.
+
+---
+
+## Education
+
+| Timeline | Program | Institution |
+| :--- | :--- | :--- |
+| **2026 – 2027** | **Python Full Stack Training** | **NxtWave Intensive**, Hyderabad |
+| **2022 – 2026** | **Bachelor of Technology (B.Tech)** | **SVS Group of Institutions**, Hanamkonda |
+
+---
+
+## Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Movie Finder</h3>
+      <p>
+        Real-time movie discovery web app powered by the <strong>TMDB REST API</strong>. Supports instant title search, ratings, release years, filtering, sorting, and overviews with reusable React components, loading/error states, and unit tests.
+      </p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=react,js,css,vite,netlify&theme=dark" height="24" alt="React, JavaScript, CSS3, Vite, Netlify" />
+      </p>
+      <p>
+        <a href="https://github.com/Vishnu-Chikkudu/movie-search-app"><strong>Repo</strong></a> &nbsp;·&nbsp;
+        <a href="https://movie-finder-vishnu.netlify.app/"><strong>Live</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Personal Portfolio Website</h3>
+      <p>
+        Responsive personal developer portfolio engineered to present technical skills, projects, and live demos with a focus on performance, accessibility, and clean visual hierarchy across desktop and mobile devices.
+      </p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=react,vite,html,css,js,netlify&theme=dark" height="24" alt="React, Vite, HTML5, CSS3, JavaScript, Netlify" />
+      </p>
+      <p>
+        <a href="https://github.com/Vishnu-Chikkudu/Vishnu-Chikkudu-Portfolio"><strong>Repo</strong></a> &nbsp;·&nbsp;
+        <a href="https://vishnu-chikkudu-portfolio.netlify.app/"><strong>Live</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Technical Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,react,html,css,tailwind,mysql,sqlite,git,github,vscode,netlify&perline=12&theme=dark" alt="Python, JavaScript, React, HTML5, CSS3, Tailwind CSS, MySQL, SQLite, Git, GitHub, VS Code, Netlify" />
+</p>
+
+---
+
+## GitHub Activity &amp; Contribution Heatmap
+
+<div align="center">
+  <a href="https://github.com/Vishnu-Chikkudu">
+    <img src="https://ghchart.rshah.org/701A3D/Vishnu-Chikkudu" alt="Vishnu Chikkudu's GitHub Contribution Heatmap" width="100%" />
+  </a>
+  <br />
+  <sub>Live GitHub contribution heatmap for <a href="https://github.com/Vishnu-Chikkudu">@Vishnu-Chikkudu</a></sub>
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://github.com/Vishnu-Chikkudu">
+    <img src="https://streak-stats.demolab.com/?user=Vishnu-Chikkudu&background=190B12&border=451126&ring=C77B9B&fire=E5B5C7&currStreakLabel=F8F0F3&sideLabels=E5B5C7&currStreakNum=F8F0F3&sideNums=F8F0F3&dates=C77B9B" alt="Vishnu Chikkudu's GitHub Streak Stats" />
+  </a>
+</div>
+
+---
+
+## Connect
+
+[Portfolio](https://vishnu-chikkudu-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/vishnu-chikkudu-3762b32a5/) · [GitHub](https://github.com/Vishnu-Chikkudu) · [chikkuduv3@gmail.com](mailto:chikkuduv3@gmail.com)
+
+---
+
+<div align="center">
+  <img src="./assets/vishnu-footer.svg" alt="Vishnu Chikkudu — Python & Full-Stack Developer" width="100%" />
+</div>
