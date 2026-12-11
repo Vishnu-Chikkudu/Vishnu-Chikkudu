@@ -42,7 +42,7 @@ I am **Vishnu Chikkudu**, a **Python Developer** based in **Hyderabad, Telangana
         Real-time movie discovery web app powered by the <strong>TMDB REST API</strong>. Supports instant title search, ratings, release years, filtering, sorting, and overviews with reusable React components, loading/error states, and unit tests.
       </p>
       <p>
-        <img src="https://skillicons.dev/icons?i=react,js,css,vite,netlify&theme=dark" height="24" alt="React, JavaScript, CSS3, Vite, Netlify" />
+        <strong>Stack:</strong> <code>React</code> · <code>JavaScript</code> · <code>TMDB API</code> · <code>CSS3</code> · <code>Vite</code> · <code>Netlify</code>
       </p>
       <p>
         <a href="https://github.com/Vishnu-Chikkudu/movie-search-app"><strong>Repo</strong></a> &nbsp;·&nbsp;
@@ -55,7 +55,7 @@ I am **Vishnu Chikkudu**, a **Python Developer** based in **Hyderabad, Telangana
         Responsive personal developer portfolio engineered to present technical skills, projects, and live demos with a focus on performance, accessibility, and clean visual hierarchy across desktop and mobile devices.
       </p>
       <p>
-        <img src="https://skillicons.dev/icons?i=react,vite,html,css,js,netlify&theme=dark" height="24" alt="React, Vite, HTML5, CSS3, JavaScript, Netlify" />
+        <strong>Stack:</strong> <code>React</code> · <code>Vite</code> · <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code> · <code>Netlify</code>
       </p>
       <p>
         <a href="https://github.com/Vishnu-Chikkudu/Vishnu-Chikkudu-Portfolio"><strong>Repo</strong></a> &nbsp;·&nbsp;
